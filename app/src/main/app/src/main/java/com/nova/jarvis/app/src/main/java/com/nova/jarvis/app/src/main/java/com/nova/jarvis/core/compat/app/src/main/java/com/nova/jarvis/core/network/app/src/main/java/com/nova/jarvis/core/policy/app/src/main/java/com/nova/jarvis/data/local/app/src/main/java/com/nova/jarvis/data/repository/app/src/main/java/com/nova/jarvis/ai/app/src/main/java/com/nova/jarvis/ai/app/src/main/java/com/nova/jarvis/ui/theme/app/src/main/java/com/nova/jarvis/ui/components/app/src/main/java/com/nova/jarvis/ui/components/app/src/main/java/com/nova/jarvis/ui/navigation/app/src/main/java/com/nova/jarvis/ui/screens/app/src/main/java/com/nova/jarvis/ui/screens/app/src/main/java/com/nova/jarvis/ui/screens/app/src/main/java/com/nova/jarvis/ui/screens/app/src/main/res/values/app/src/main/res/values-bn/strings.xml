@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOVA JARVIS</string>
+
+    <string name="nav_home">হোম</string>
+    <string name="nav_tasks">টাস্ক</string>
+    <string name="nav_notes">নোট</string>
+    <string name="nav_assistant">সহকারী</string>
+
+    <string name="home_pending">বাকি টাস্ক</string>
+    <string name="home_notes">সংরক্ষিত নোট</string>
+    <string name="status_online">অনলাইন</string>
+    <string name="status_offline">অফলাইন · লোকাল মোড</string>
+
+    <string name="compat_title">ডিভাইস সামঞ্জস্য</string>
+    <string name="compat_android">অ্যান্ড্রয়েড</string>
+    <string name="compat_google">গুগল সার্ভিস</string>
+    <string name="compat_huawei">হুয়াওয়ে সার্ভিস</string>
+    <string name="found">পাওয়া গেছে</string>
+    <string name="not_found">পাওয়া যায়নি</string>
+    <string name="rec_none">গুগল বা হুয়াওয়ে সার্ভিস পাওয়া যায়নি। রিমাইন্ডার AlarmManager দিয়ে চলবে, কোনো ক্লাউড সার্ভিস লাগবে না।</string>
+    <string name="rec_gms">গুগল সার্ভিস পাওয়া গেছে। এই ধাপে Firebase লাগবে না।</string>
+    <string name="rec_huawei">হুয়াওয়ে সার্ভিস পাওয়া গেছে। রিমাইন্ডার AlarmManager দিয়ে চলবে, হুয়াওয়ে পুশ লাগবে না।</string>
+
+    <string name="tasks_title">টাস্ক</string>
+    <string name="task_hint">একটি টাস্ক লিখুন</string>
+    <string name="add">যোগ করুন</string>
+    <string name="task_empty">এখনও কোনো টাস্ক নেই। উপরে প্রথম টাস্ক যোগ করুন।</string>
+    <string name="voice">ভয়েস</string>
+    <string name="voice_coming">ভয়েস ইনপুট পরের ধাপে যুক্ত হবে।</string>
+    <string name="voice_permission_title">মাইক্রোফোন অনুমতি দেবেন?</string>
+    <string name="voice_permission_body">ভয়েস বোতাম চাপলেই মাইক্রোফোন ব্যবহার হবে। অডিও প্রসেসিং পরের ধাপে আসবে।</string>
+
+    <string name="delete">মুছুন</string>
+    <string name="delete_title">এই আইটেমটি মুছবেন?</string>
+    <string name="delete_body">এটি আর ফেরানো যাবে না।</string>
+    <string name="confirm">নিশ্চিত করুন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="allow">অনুমতি দিন</string>
+
+    <string name="notes_title">নোট</string>
+    <string name="note_title_hint">নোটের শিরোনাম</string>
+    <string name="note_body_hint">নোট লিখুন</string>
+    <string name="save">সংরক্ষণ</string>
+    <string name="notes_empty">এখনও কোনো নোট নেই।</string>
+
+    <string name="assistant_title">সহকারী</string>
+    <string name="assistant_hint">NOVA-কে জিজ্ঞাসা করুন…</string>
+    <string name="send">পাঠান</string>
+    <string name="assistant_mode_offline">অফলাইন মোড: শুধু মৌলিক কমান্ড।</string>
+    <string name="assistant_help">আমি বাকি টাস্ক গুনতে পারি এবং টাস্ক ও নোট পরিচালনায় সাহায্য করতে পারি। অনলাইন AI একটি নিরাপদ প্রক্সি লাগলে পরের ধাপে চালু হবে।</string>
+    <string name="assistant_pending">আপনার %1$d টি বাকি টাস্ক আছে।</string>
+    <string name="assistant_unknown">আমি শুধু মৌলিক অফলাইন কমান্ড বুঝি। লিখে দেখুন: help অথবা tasks</string>
+</resources>
