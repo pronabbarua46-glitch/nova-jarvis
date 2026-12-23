@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOVA JARVIS</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_assistant">Assistant</string>
+
+    <string name="home_pending">Pending tasks</string>
+    <string name="home_notes">Saved notes</string>
+    <string name="status_online">Online</string>
+    <string name="status_offline">Offline · local mode</string>
+
+    <string name="compat_title">Device compatibility</string>
+    <string name="compat_android">Android</string>
+    <string name="compat_google">Google services</string>
+    <string name="compat_huawei">Huawei services</string>
+    <string name="found">Found</string>
+    <string name="not_found">Not found</string>
+    <string name="rec_none">No Google or Huawei services found. Reminders will use AlarmManager, which needs no cloud service.</string>
+    <string name="rec_gms">Google services found. This milestone does not need Firebase.</string>
+    <string name="rec_huawei">Huawei services found. Reminders will use AlarmManager, so Huawei push is not required.</string>
+
+    <string name="tasks_title">Tasks</string>
+    <string name="task_hint">Add a task</string>
+    <string name="add">Add</string>
+    <string name="task_empty">No tasks yet. Add your first task above.</string>
+    <string name="voice">Voice</string>
+    <string name="voice_coming">Voice input arrives in the next milestone.</string>
+    <string name="voice_permission_title">Allow microphone?</string>
+    <string name="voice_permission_body">NOVA uses the microphone only when you press Voice. Audio processing comes in the next milestone.</string>
+
+    <string name="delete">Delete</string>
+    <string name="delete_title">Delete this item?</string>
+    <string name="delete_body">This cannot be undone.</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="allow">Allow</string>
+
+    <string name="notes_title">Notes</string>
+    <string name="note_title_hint">Note title</string>
+    <string name="note_body_hint">Write your note</string>
+    <string name="save">Save</string>
+    <string name="notes_empty">No notes yet.</string>
+
+    <string name="assistant_title">Assistant</string>
+    <string name="assistant_hint">Ask NOVA…</string>
+    <string name="send">Send</string>
+    <string name="assistant_mode_offline">Offline mode: basic commands only.</string>
+    <string name="assistant_help">I can count your pending tasks and help you manage tasks and notes. Online AI needs a secure proxy, which comes in a later milestone.</string>
+    <string name="assistant_pending">You have %1$d pending tasks.</string>
+    <string name="assistant_unknown">I only understand basic offline commands. Try: help or tasks.</string>
+</resources>
